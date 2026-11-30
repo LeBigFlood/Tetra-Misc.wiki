@@ -26,4 +26,6 @@ Crafted with 5 Metal fragments, 2 Bolts and 2 Insulated plates. Is used to **rei
 ***
 
 ### Curved Guard
-A guard module for swords, craftable out of _metal_, _scale_ and _bone_. Provides no defense. Material flexibility **increases attack speed**.
+A guard module for swords, craftable out of _metal_, _scale_ and _bone_. 
+
+Provides no defense. Material flexibility **increases attack speed**.
