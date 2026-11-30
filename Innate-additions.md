@@ -25,7 +25,14 @@ Crafted with 5 Metal fragments, 2 Bolts and 2 Insulated plates. Is used to **rei
 
 ***
 
-### Curved Guard
+### Curved Guard (module)
 A guard module for swords, craftable out of _metal_, _scale_ and _bone_. Provides no defense.
 
 Material flexibility **increases attack speed**.
+
+***
+
+### Forged Studs (improvement)
+Applied through the 'Studded Plate' shield schematic with 'Metal fragments' as the material. 
+
+Provides **+120 durability** and a unique studded texture overlay.
