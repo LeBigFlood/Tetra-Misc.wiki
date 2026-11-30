@@ -35,4 +35,4 @@ Material flexibility **increases attack speed**.
 ### Forged Studs (improvement)
 Applied through the 'Studded Plate' shield schematic with 'Metal fragments' as the material. 
 
-Provides **+120 durability** and a unique studded texture overlay.
+Provides **+120 durability** and a unique stud texture overlay.
