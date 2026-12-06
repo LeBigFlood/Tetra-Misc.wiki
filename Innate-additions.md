@@ -25,8 +25,19 @@ Crafted with 5 Metal fragments, 2 Bolts and 2 Insulated plates. Is used to **rei
 
 ***
 
+### Battlespade (module)
+A head module for single-headed tools, craftable from _wood, stone, metal, gem_ and _bone_.
+
+Compared to 'Spearhead' module, has slightly higher damage and lower speed; **density** increases damage _slightly more_.
+
+Possesses innate _Throwable_ and _Stun_ - **density** increases latter.
+
+Can be used as a shovel.
+
+***
+
 ### Curved Guard (module)
-A guard module for swords, craftable from _metal_, _scale_ and _bone_. Provides no defense.
+A guard module for swords, craftable from _metal, scale_ and _bone_. Provides no defense.
 
 Material flexibility **increases attack speed**.
 
