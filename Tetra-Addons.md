@@ -3,7 +3,7 @@
 ### _Compound_ armor modules
 Armor modules crafting with _Compound plating_. Like _Insulated plate_ modules, they provide good protection with a **milder agility penalty** compared to other materials, but come with **unique drawbacks**. 
 
-Can be made adjustable by installing bolts into them, allowing **tweaking** of unique drawbacks - weakening one and strengthening the other.
+Can be made adjustable by installing bolts into them, allowing **tweaking** of unique drawbacks - weakening one and strengthening the other. Drawbacks can be **honed**, weakening them.
 
 **Drawbacks:**
 * Sallet: +20% Harvest & Attack Stamina Cost
