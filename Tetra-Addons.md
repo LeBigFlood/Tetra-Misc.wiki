@@ -57,13 +57,17 @@ Identical to curved guard of lesser, one-handed swords.
 ### Battlehammer (module)
 Head module for polearms, craftable from _wood, stone, metal_ and _bone_.
 
-Compared to 'Spearhead' polearm module, has higher damage and much lower speed; **hardness** and **density** increase damage _more_.
+Compared to 'Spearhead' polearm module, has much higher damage and much lower speed; **hardness** and **density** increase damage _more_.
 
 Possesses innate _Crushing_ and _Stun_ - **hardness** increases former, **density** increases both, **flexibility** decreases both.
 Possesses _Shieldbreaker_ effect, allowing strikes to disable shields.
 
 ### Shavlberd (module)
 Head module for polearms, craftable from _wood, stone, metal, gem_ and _bone_.
+
+Compared to 'Spearhead' polearm module, has higher damage and slightly lower speed; **hardness** and **density** increase damage _slightly more_.
+
+Possesses innate **Throwable** and **Stun** - **density** increases latter.
 
 ***
 
