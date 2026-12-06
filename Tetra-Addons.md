@@ -39,6 +39,14 @@ Compared to 'Heavy Blade' module, has lower damage and higher speed; **hardness*
 
 Possesses innate 'Pry' right-click ability: upon use, damages target and **reduces target's armor** by a flat amount for a duration. Ability **can be honed**, strengthening armor reduction effect and increasing duration of effect.
 
+### Estoc (module)
+Blade module for greatswords, craftable from _metal_.
+
+Compared to 'Heavy Blade' module, has much lower damage and much higher speed; **hardness** and **density** increase damage _much less_.
+
+Possesses innate _Skewering _and _Armor Penetration_ - **hardness** increases both, **density** increases latter, **flexibility** reduces latter.
+_Skewering_ and _Armor Penetration_ **synergize**.
+
 ***
 
 # Secrets of Forging: Revelations
