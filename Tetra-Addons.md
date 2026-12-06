@@ -44,7 +44,7 @@ Blade module for greatswords, craftable from _metal_.
 
 Compared to 'Heavy Blade' module, has much lower damage and much higher speed; **hardness** and **density** increase damage _much less_.
 
-Possesses innate _Skewering _and _Armor Penetration_ - **hardness** increases both, **density** increases latter, **flexibility** reduces latter.
+Possesses innate _Skewering_ and _Armor Penetration_ - **hardness** increases both, **density** increases latter, **flexibility** reduces latter.
 _Skewering_ and _Armor Penetration_ **synergize**.
 
 ***
