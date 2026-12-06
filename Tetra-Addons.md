@@ -72,3 +72,6 @@ Possesses innate **Throwable** and **Stun** - **density** increases latter.
 ***
 
 # Tetratic Combat
+
+### Custom weapon movesets
+A bundle of new weapon movesets are introduced, currently assigned _mostly_ to modules added by this addon.
