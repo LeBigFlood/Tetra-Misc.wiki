@@ -1,9 +1,10 @@
 # Tetrawear
 
 ### _Compound_ armor modules
-Armor modules crafting with _Compound plating_. Like _Insulated plate_ modules, they provide good protection with a **milder agility penalty** compared to other materials, but come with **unique drawbacks**. 
+Armor modules crafted with _Compound plating_. Like _Insulated plate_ modules, they provide good protection with a **milder agility penalty** compared to other materials, but come with **unique drawbacks**. 
 
 Can be made adjustable by installing bolts into them, allowing **tweaking** of unique drawbacks - weakening one and strengthening the other. 
+
 Drawbacks can be **honed**, weakening them.
 
 **Drawbacks:**
@@ -25,6 +26,13 @@ _Insulated plate and Compound armor modules can be repaired with Metal fragments
 ***
 
 # Tetra: Re-Enlarged
+
+### Falchion (module)
+Blade module for greatswords, craftable from _wood, stone, metal, gem_ and _bone_.
+
+Compared to 'Heavy Blade' module, has lower damage and higher speed; **hardness** increases damage _less_, **density** - _more_.
+
+Possesses innate 'Pry' right-click ability: upon use, damages target and **reduces target's armor** by a flat amount for a duration. Ability **can be honed**, strengthening armor reduction effect and increasing duration of effect.
 
 ***
 
