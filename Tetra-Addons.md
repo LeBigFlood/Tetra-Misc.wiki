@@ -16,6 +16,8 @@ Drawbacks can be **honed**, weakening them.
 ### _Insulated plate_ Hiking sole
 Hiking sole module providing **0.8** step height, but reducing movement speed by **7%**.
 
+**Cannot** be adjusted or honed.
+
 ***
 
 _Insulated plate and Compound armor modules can be repaired with Metal fragments_.
