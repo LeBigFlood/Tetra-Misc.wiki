@@ -19,9 +19,14 @@ Hiking sole module providing **0.8** step height, but reducing movement speed by
 
 **Cannot** be adjusted or honed.
 
+### Shield additions
+Reinforcing 'Heater plate' modules with _Compound plating_ grants -30% Attack Ability Stamina Cost.
+
+Reinforcing 'Kite plate' modules (Art of Forging) grants -15% Attack Ability Stamina Cost.
+
 ***
 
-_Insulated plate and Compound armor modules can be repaired with Metal fragments_.
+_Insulated plate and 'Compound armor' modules can be repaired with Metal fragments_.
 
 ***
 
@@ -33,10 +38,6 @@ Blade module for greatswords, craftable from _wood, stone, metal, gem_ and _bone
 Compared to 'Heavy Blade' module, has lower damage and higher speed; **hardness** increases damage _less_, **density** - _more_.
 
 Possesses innate 'Pry' right-click ability: upon use, damages target and **reduces target's armor** by a flat amount for a duration. Ability **can be honed**, strengthening armor reduction effect and increasing duration of effect.
-
-***
-
-# Art of Forging
 
 ***
 
