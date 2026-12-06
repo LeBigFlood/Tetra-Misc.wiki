@@ -32,8 +32,6 @@ Compared to 'Spearhead' module, has slightly higher damage and lower speed; **de
 
 Possesses innate _Throwable_ and _Stun_ - **density** increases latter.
 
-Can be used as a shovel.
-
 ***
 
 ### Curved Guard (module)
