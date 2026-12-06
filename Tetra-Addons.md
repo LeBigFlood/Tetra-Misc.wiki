@@ -67,7 +67,7 @@ Head module for polearms, craftable from _wood, stone, metal, gem_ and _bone_.
 
 Compared to 'Spearhead' polearm module, has higher damage and slightly lower speed; **hardness** and **density** increase damage _slightly more_.
 
-Possesses innate **Throwable** and **Stun** - **density** increases latter.
+Possesses innate _Throwable_ and _Stun_ - **density** increases latter.
 
 ***
 
