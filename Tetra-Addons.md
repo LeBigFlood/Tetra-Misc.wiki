@@ -20,9 +20,9 @@ Hiking sole module providing **0.8** step height, but reducing movement speed by
 **Cannot** be adjusted or honed.
 
 ### Shield additions
-Reinforcing 'Heater plate' modules with _Compound plating_ grants -30% Attack Ability Stamina Cost.
+Reinforcing 'Heater plate' modules with _Compound plating_ grants **-30%** Attack Ability Stamina Cost.
 
-Reinforcing 'Kite plate' modules (Art of Forging) grants -15% Attack Ability Stamina Cost.
+Reinforcing 'Kite plate' modules (Art of Forging) grants **-15%** Attack Ability Stamina Cost.
 
 ***
 
