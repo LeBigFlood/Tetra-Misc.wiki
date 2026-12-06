@@ -47,9 +47,15 @@ Compared to 'Heavy Blade' module, has much lower damage and much higher speed; *
 Possesses innate _Skewering_ and _Armor Penetration_ - **hardness** increases both, **density** increases latter, **flexibility** reduces latter.
 _Skewering_ and _Armor Penetration_ **synergize**.
 
+### Curved guard (module)
+Identical to curved guard of lesser, one-handed swords.
+
 ***
 
 # Secrets of Forging: Revelations
+
+### Battlehammer (module)
+Head module for polearms.
 
 ***
 
